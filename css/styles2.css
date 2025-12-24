@@ -1,0 +1,363 @@
+body, html {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: "Poppins", sans-serif;
+  background-image: url("../src/bg.jpg");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: rgb(0, 173, 165);
+  background-attachment: fixed;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #0cb7a3, #0ca7b7);
+  color: white;
+  justify-content: space-between;
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  padding: 15px 40px;
+  margin: 0;
+  text-align: center;
+}
+
+.navbar nav a {
+  text-decoration: none;
+  color: white;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.navbar nav a:hover {
+  background-color: #0e7c88;
+  color: #ffd700;
+}
+
+.headerlogo {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.headerlogo img {
+  border-radius: 5px;
+}
+
+#Active {
+  background-color: #ffd700;
+  color: #0f172a;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+#Active:hover {
+  background-color: #0e7c88;
+  color: #ffd700;
+}
+
+main{
+  flex: 1 0 auto;
+  margin: 30px auto;
+  padding: 20px;
+  position: relative;
+  background: #ffffff92;
+  border-radius: 20px;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+  width: 95%;
+}
+
+.footer {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 8px 0;
+  text-align: center;
+  font-size: 13px;
+  background-color: rgba(192, 192, 192, 0.7);
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+
+.manageusercontainer {
+  width: 100%;
+  margin: auto;
+}
+
+.searchsection {
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+.searchbar {
+  padding: 8px 12px;
+  width: 250px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.HistoryTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.HistoryTable th, .HistoryTable td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.HistoryTable th {
+  background-color: #0e7c88;
+  color: white;
+  padding: 12px;
+}
+
+.HistoryTable tbody tr:nth-child(odd) {
+  background-color: #f7f7f7;
+}
+
+.HistoryTable tbody tr:nth-child(even) {
+  background-color: #e0f7fa;
+}
+
+.printbtn , .detailBtn {
+  padding: 6px 12px;
+  background-color: #0062ac;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.printbtn:hover , .detailBtn:hover  {
+  background-color: #002644;
+}
+
+.walletTopBar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.hideBtn,.addBtn{
+    text-decoration: none;
+    padding:6px 15px;
+    border-radius:20px;
+    border:1px solid #000;
+    cursor:pointer;
+    background-color: white;
+    color: black;
+}
+
+.addBtn{
+  float:right;
+}
+
+.hideBtn:hover , .addBtn:hover{
+  background-color: #4b4b4b;
+  color: white;
+}
+
+.walletContainer{
+    margin-top:20px;
+    display:flex;
+    gap:40px;
+}
+
+.walletTable table, .walletDetails table{
+    border-collapse:collapse;
+    width:100%;
+}
+
+.walletTable th, .walletTable td,
+.walletDetails th,.walletDetails td{
+    border:1px solid #000;
+    padding:8px;
+    text-align:center;
+}
+
+.walletDetails{
+    width:40%;
+    background:#fff;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.3);
+}
+
+.walletTopBar{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.trxWrapper{
+  max-height: 350px;
+  overflow: auto;
+}
+
+.trxWrapper::-webkit-scrollbar{
+  width: 8px;
+}
+
+.trxWrapper::-webkit-scrollbar-thumb{
+  background: #70707060;
+  border-radius: 10px;
+}
+
+.dialog{
+  min-width: 400px;
+  padding: 25px;
+  border: 0;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  background: #fff;
+  animation: dialogSlide 0.3s;
+}
+
+.dialog::backdrop{
+  background: #0e7c88cf;
+  animation: dialodBackdropFade 0.2s;
+}
+
+@keyframes dialogSlide {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+}
+
+@keyframes dialodBackdropFade {
+  from {
+    background: rgba(0, 0, 0, 0);
+  }
+}
+
+.dialogbutton {
+  padding: 10px 200px;
+  background-color: #f93939;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dialogbutton:hover {
+  background-color: #9a1d1d;
+  transform: scale(1.05);
+}
+
+.addMoneyForm input {
+    width: 90%;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.presetAmount {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.presetAmount button {
+    padding: 8px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    background: #fff;
+    cursor: pointer;
+}
+
+.payMethod .payBtn {
+    width: 90%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #f1f5ff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Container */
+.profile-container , .formContainer {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+
+/* Form */
+.profile-form label , .formContainer label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.profile-form input[type="text"],
+.profile-form input[type="email"],
+.profile-form input[type="tel"],
+.profile-form input[type="password"],
+.formContainer input[type="text"],
+.username,
+.formContainer input[type="number"]  {
+    width: 100%;
+    padding: 10px;
+    height: 40px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Submit & Delete buttons */
+.profile-form .submitbutton,.formContainer .submitbutton  {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-right: 2%;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.profile-form .deletebtn {
+    background-color: #f44336;
+}
+
+.profile-form .submitbutton:hover {
+    background-color: #2e5930;
+    transform: scale(1.05);
+}
+
+/* Checkbox */
+#showPassword {
+    margin-top: 10px;
+}
